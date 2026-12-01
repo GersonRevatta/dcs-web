@@ -1,7 +1,11 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
   plugins: [vue()],
-  server: { port: 8080, strictPort: true },
-})
+  base: command === 'build' ? '/dcs-web/' : '/',
+  server: {
+    port: 8080,
+    strictPort: true,
+  },
+}))
