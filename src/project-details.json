@@ -1,0 +1,409 @@
+{
+  "balanzas": {
+    "challenge": "Asegurar que el camión esté completamente dentro de la balanza y registrar su placa sin errores antes de capturar el peso en SAP, en 9 balanzas con tránsito continuo.",
+    "solution": "Dos cámaras PTZ sincronizadas (frontal y trasera) con IA en el borde detectan camión, llantas y placa, hacen zoom óptico para el OCR y entregan placa y posicionamiento a SAP en cada pesaje.",
+    "metrics": [
+      {
+        "value": "98,9 %",
+        "label": "Precisión de posición",
+        "description": "Camión validado dentro de la balanza."
+      },
+      {
+        "value": "100 %",
+        "label": "Precisión del OCR",
+        "description": "Reconocimiento de placas con zoom óptico."
+      },
+      {
+        "value": "9",
+        "label": "Balanzas en operación",
+        "description": "Distribuidas en 7 sedes del país."
+      },
+      {
+        "value": "Tiempo real",
+        "label": "Integrado con SAP",
+        "description": "Placa y posición listas al momento del pesaje."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Ingreso a balanza",
+        "description": "Ambas cámaras confirman el camión dentro de la zona de pesaje."
+      },
+      {
+        "title": "Zoom y OCR de placa",
+        "description": "PTZ acerca la imagen y varias lecturas se validan por consenso."
+      },
+      {
+        "title": "Posicionamiento",
+        "description": "Llantas, frente y parte trasera medidos contra las líneas de la balanza."
+      },
+      {
+        "title": "Respuesta a SAP",
+        "description": "Al pesar, SAP consulta y recibe la placa y el estado de posición."
+      },
+      {
+        "title": "Evidencia guardada",
+        "description": "Fotos frontal, trasera, placa y datos en el servidor del cliente."
+      }
+    ]
+  },
+  "palanquillas": {
+    "challenge": "La identificación y el conteo de coladas y palanquillas que se cargan a los hornos de recalentamiento era manual, con riesgo de error y poca trazabilidad.",
+    "solution": "Cámaras PTZ en cada mesa detectan la palanquilla, leen su código por OCR y la cuentan. El resultado se contrasta con lo agendado y se alerta al PLC si no coincide.",
+    "metrics": [
+      {
+        "value": "98,40 %",
+        "label": "Detección de palanquillas",
+        "description": "Precisión del modelo de detección."
+      },
+      {
+        "value": "98,72 %",
+        "label": "Precisión del OCR",
+        "description": "Lectura del número de colada."
+      },
+      {
+        "value": "4 mesas",
+        "label": "8 cámaras en operación",
+        "description": "Dos cámaras por mesa, en extremos opuestos."
+      },
+      {
+        "value": "Tiempo real",
+        "label": "Respuesta inmediata",
+        "description": "Lectura, conteo y alertas al instante."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Detección",
+        "description": "Detecta cada palanquilla y el lado donde está el código."
+      },
+      {
+        "title": "Lectura OCR",
+        "description": "Reconoce códigos de 5, 6 u 8 dígitos; zoom en palanquillas cortas."
+      },
+      {
+        "title": "Conteo",
+        "description": "Cuenta cada pieza al cruzar una línea virtual."
+      },
+      {
+        "title": "Evidencias",
+        "description": "Imágenes y registro CSV de cada palanquilla."
+      },
+      {
+        "title": "Alerta al PLC",
+        "description": "Bridge IoT2050 avisa si difiere del agendamiento."
+      }
+    ]
+  },
+  "epp": {
+    "challenge": "En planta no basta con que el trabajador lleve el EPP: debe estar bien colocado. Hoy esa verificación es manual y no cubre todas las zonas ni todos los turnos.",
+    "solution": "Un modelo entrenado con imágenes de la propia planta que analiza varias cámaras por zona, usa zoom óptico motorizado para ver el EPP a distancia y envía alertas y reportes al líder y al equipo de seguridad.",
+    "metrics": [
+      {
+        "value": ">97 %",
+        "label": "Objetivo de precisión",
+        "description": "Por cada tipo de EPP, en condiciones reales."
+      },
+      {
+        "value": "Tiempo real",
+        "label": "Objetivo de respuesta",
+        "description": "También sobre video grabado."
+      },
+      {
+        "value": "Multicámara",
+        "label": "Cobertura por zona",
+        "description": "Varias cámaras trabajando juntas."
+      },
+      {
+        "value": "Zoom",
+        "label": "Detección a distancia",
+        "description": "Óptico motorizado, en evaluación."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cámaras por zona",
+        "description": "Varias cámaras cubren el área de trabajo."
+      },
+      {
+        "title": "Detección de personas",
+        "description": "Localiza y sigue a cada trabajador."
+      },
+      {
+        "title": "Zoom óptico",
+        "description": "Acerca la imagen para ver el EPP a distancia."
+      },
+      {
+        "title": "Análisis del EPP",
+        "description": "Clasifica: correcto, incorrecto o ausente."
+      },
+      {
+        "title": "Alertas y reportes",
+        "description": "Avisos oportunos y estadísticas de cumplimiento."
+      }
+    ]
+  },
+  "fragmentadora": {
+    "challenge": "La fragmentación de chatarra combina maquinaria pesada, tránsito de vehículos y operación continua. Había que impedir el ingreso de personas a las zonas de riesgo durante la producción, con una precisión mínima del 90 %.",
+    "solution": "Un sistema de análisis de video multicámara detecta y sigue personas dentro de zonas de interés configurables y actúa al instante: avisa al equipo con evidencia y envía una señal digital al PLC de la planta.",
+    "metrics": [
+      {
+        "value": "99,37 %",
+        "label": "Efectividad de detección",
+        "description": "Meta exigida: ≥ 90 %. Medido en zona de operación real."
+      },
+      {
+        "value": "4",
+        "label": "Cámaras en simultáneo",
+        "description": "Arquitectura multihilo y escalable."
+      },
+      {
+        "value": "3 s",
+        "label": "Clip de video por alerta",
+        "description": "Con hora y cámara, directo a Telegram."
+      },
+      {
+        "value": "Tiempo real",
+        "label": "Baja latencia",
+        "description": "Respuesta inmediata en un entorno de monitoreo crítico."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Detección por IA",
+        "description": "Detecta y sigue personas con un modelo entrenado con video de la planta."
+      },
+      {
+        "title": "Zona de interés (ROI)",
+        "description": "Área configurable que se vuelve roja al detectar una persona."
+      },
+      {
+        "title": "Alerta con evidencia",
+        "description": "Clip a Telegram y captura recortada en carpeta compartida."
+      },
+      {
+        "title": "Señal al PLC",
+        "description": "Salida digital (Arduino + relé) para alarma y control del proceso."
+      },
+      {
+        "title": "Monitoreo web en vivo",
+        "description": "Transmisión con las detecciones dibujadas en tiempo real."
+      }
+    ]
+  },
+  "comedores": {
+    "challenge": "Evitar aglomeraciones y colas en los comedores sin instalar cámaras dentro de ellos y sin grabar imágenes: solo contar, durante el horario de comida.",
+    "solution": "Una cámara cenital por puerta detecta y sigue personas y cuenta entradas y salidas al cruzar una línea virtual. El aforo se calcula en el borde y se publica en un aplicativo web.",
+    "metrics": [
+      {
+        "value": "98,7 %",
+        "label": "Precisión de conteo",
+        "description": "Entradas y salidas contabilizadas."
+      },
+      {
+        "value": "4",
+        "label": "Comedores",
+        "description": "6 puertas supervisadas en total."
+      },
+      {
+        "value": "Tiempo real",
+        "label": "Aforo actualizado",
+        "description": "Datos enviados al aplicativo web."
+      },
+      {
+        "value": "Multicámara",
+        "label": "Puertas sincronizadas",
+        "description": "Un solo aforo por comedor de 2 puertas."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cámara por puerta",
+        "description": "Vista cenital que evita oclusiones en el tránsito de varias personas."
+      },
+      {
+        "title": "Detección y seguimiento",
+        "description": "IA en el borde asigna un ID único a cada persona."
+      },
+      {
+        "title": "Línea virtual",
+        "description": "El sentido del cruce define si es una entrada o una salida."
+      },
+      {
+        "title": "Aforo del comedor",
+        "description": "Entradas menos salidas, sincronizadas entre puertas."
+      },
+      {
+        "title": "Aplicativo web",
+        "description": "Espacios disponibles consultables antes de ir al comedor."
+      }
+    ]
+  },
+  "gruas-iman": {
+    "challenge": "Las grúas mueven paquetes de acero suspendidos cerca de personal en tránsito. El equipo de protección personal no basta para evitar accidentes fatales por aplastamiento.",
+    "solution": "El sistema detecta la carga y estima su altura, define una zona roja y una amarilla, y detecta personas en ellas. En zona roja frena la grúa vía PLC y activa la alarma; el operador reanuda tras verificar.",
+    "metrics": [
+      {
+        "value": "98,4 %",
+        "label": "Precisión de detección",
+        "description": "De trabajadores, en zonas roja y amarilla."
+      },
+      {
+        "value": "4",
+        "label": "Grúas puente",
+        "description": "Sistema implementado en operación."
+      },
+      {
+        "value": "Tiempo real",
+        "label": "Respuesta inmediata",
+        "description": "Parada automática en zona roja."
+      },
+      {
+        "value": "Altura 3D",
+        "label": "Estimación de carga",
+        "description": "Zonas que se ajustan a la altura."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Detección de personas",
+        "description": "Modelo de IA que sigue a los trabajadores cerca de la carga."
+      },
+      {
+        "title": "Zonas dinámicas",
+        "description": "Zonas roja y amarilla que siguen la carga y su altura."
+      },
+      {
+        "title": "Bridge al PLC",
+        "description": "Frena con rampa de deceleración y activa la sirena."
+      },
+      {
+        "title": "Evidencias en la nube",
+        "description": "Registro de eventos en Amazon S3 para auditoría."
+      },
+      {
+        "title": "Monitoreo en cabina",
+        "description": "Video en vivo con las zonas dibujadas para el operador."
+      }
+    ]
+  },
+  "barras-trabadas": {
+    "challenge": "Hoy el operador detecta a ojo la pérdida de trayectoria. Mientras reacciona, las cajas anteriores siguen alimentando acero: un solo evento causó una parada de unas 12 horas.",
+    "solution": "8 cámaras infrarrojas de alta velocidad miden la desviación de la barra entre cajas. Alerta R1 al operador y parada automática R2 por contacto seco, con evidencia de cada evento.",
+    "metrics": [
+      {
+        "value": "<10 mm",
+        "label": "Precisión de medición",
+        "description": "Subpíxel a ~1 mm/px."
+      },
+      {
+        "value": "8",
+        "label": "Cámaras en el tren",
+        "description": "Una por espacio entre cajas."
+      },
+      {
+        "value": "<100 ms",
+        "label": "De la condición a la señal",
+        "description": "Meta de diseño de la propuesta."
+      },
+      {
+        "value": "R1 · R2",
+        "label": "Alerta y parada",
+        "description": "Dos niveles por zona."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Captura infrarroja",
+        "description": "Cámaras monocromas con filtro IR; la barra al rojo vivo domina la imagen."
+      },
+      {
+        "title": "Zonas entre cajas",
+        "description": "Cada espacio es una zona con su trayectoria de referencia aprendida."
+      },
+      {
+        "title": "Medición en mm",
+        "description": "Desviación, velocidad e inclinación del eje de la barra en cada imagen."
+      },
+      {
+        "title": "Alerta R1 / Parada R2",
+        "description": "Circulina al operador o señal de parada al tren, con confirmación."
+      },
+      {
+        "title": "Evidencia y trazabilidad",
+        "description": "Imágenes, clip y gráfica de cada evento enlazados al registro."
+      }
+    ],
+    "note": "Demostración con video real de planta y escenarios simulados. Los rangos son referenciales.",
+    "architecture": [
+      {
+        "title": "Captura y red de cámaras",
+        "description": "Ocho cámaras monocromas con obturador global y filtro IR. Tramos S1–S2, S2–S3, S3–S4, S4–S5, S5–S6, S6–SH1, SH1–S7 y S7–S8. Red aislada con enlaces GigE Vision PoE de punto a punto. Vista lateral casi frontal (~12°), eje óptico a la altura de paso, fiduciales LED NIR y carcasas IP67 refrigeradas con cortina de aire. Escala aproximada de 1–1,7 mm/px por tramo."
+      },
+      {
+        "title": "Procesamiento y medición",
+        "description": "PC industrial en gabinete climatizado con GPU NVIDIA RTX, dos tarjetas GigE PoE de cuatro puertos, UPS y fuente de 24 VDC. Medición a 80 fps y modelos optimizados con TensorRT. Trayectoria aprendida por formato, evaluación por tramo y umbrales R1 y R2 en ambos sentidos del desvío."
+      },
+      {
+        "title": "Interfaz con el PLC",
+        "description": "E/S digital con salidas a transistor, modo seguro con watchdog y relés de interfaz. Señales cableadas de 24 VDC por contacto seco. DO1 para parada R2, DO2 para alerta R1, DO3 para circulina y DO4 para estado operativo. El PLC recibe parada, alerta de desvío menor y estado operativo. La lógica de parada en el PLC está a cargo del cliente."
+      },
+      {
+        "title": "Puesto del operador",
+        "description": "Monitor HMI con estado por zona y desviación medida en milímetros, conectado por HDMI o DisplayPort. Circulina con señal sonora y luminosa."
+      },
+      {
+        "title": "Registro y red corporativa",
+        "description": "Registro de eventos y evidencias, cola local ante pérdida de red y firewall de host. Codificación H.265 mediante NVENC y servidor RTSP. Red corporativa con firewall, Ethernet cifrado y RTSP. Registros en PostgreSQL, evidencias en Amazon S3 y grabación continua en NVR mediante RTSP/H.265."
+      }
+    ]
+  },
+  "cruceta": {
+    "challenge": "Se necesitaba una supervisión transparente, sin conexión física con los operadores: los sistemas anteriores resultaron poco útiles por el desgaste debido a la fricción y la temperatura del área.",
+    "solution": "Una cámara cenital y una tarjeta de procesamiento con un modelo YOLO entrenado detectan al personal. Si ingresa al área protegida, una señal de E/S detiene la cruceta vía PLC.",
+    "metrics": [
+      {
+        "value": "97,9 %",
+        "label": "Precisión de detección",
+        "description": "Alcanzada con el modelo entrenado en la zona real."
+      },
+      {
+        "value": "2",
+        "label": "Zonas de riesgo",
+        "description": "Amarilla (advertencia) y roja (parada)."
+      },
+      {
+        "value": "1",
+        "label": "Cámara + Jetson Nano",
+        "description": "Hardware compacto de procesamiento en el borde."
+      },
+      {
+        "value": "Tiempo real",
+        "label": "Vista para el encargado",
+        "description": "Detecciones en un televisor."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Vista cenital",
+        "description": "Una cámara supervisa toda el área de la cruceta desde arriba."
+      },
+      {
+        "title": "Detección de personal",
+        "description": "YOLO detecta a cada trabajador en tiempo real."
+      },
+      {
+        "title": "Zona roja o amarilla",
+        "description": "Verifica en qué zona se encuentra cada persona."
+      },
+      {
+        "title": "Alerta al PLC",
+        "description": "Señal distinta por zona; la roja detiene la cruceta."
+      },
+      {
+        "title": "Registro para auditoría",
+        "description": "Eventos guardados en el aplicativo AIVISION."
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "balanzas": {
+    "gallery": [
+      {
+        "file": "proyectos/balanzas-1.webp",
+        "alt": "Camión posicionado con detección de llantas y placa",
+        "width": 1159,
+        "height": 652,
+        "caption": "ROI de la balanza, llantas, distancias y placa detectadas."
+      },
+      {
+        "file": "proyectos/balanzas-2.webp",
+        "alt": "Zoom óptico sobre la placa",
+        "width": 1065,
+        "height": 601,
+        "caption": "Zoom óptico motorizado para OCR."
+      },
+      {
+        "file": "proyectos/balanzas-3.webp",
+        "alt": "Posicionamiento de un vehículo de doble carreta",
+        "width": 960,
+        "height": 541,
+        "caption": "Doble carreta: la última llanta define el pesaje."
+      },
+      {
+        "file": "proyectos/balanzas-4.webp",
+        "alt": "Evidencia de pesaje",
+        "width": 415,
+        "height": 87,
+        "caption": "Evidencia para auditoría: vistas frontal y trasera, placa y datos."
+      },
+      {
+        "file": "proyectos/balanzas-5.webp",
+        "alt": "Balanza libre a la espera del vehículo",
+        "width": 1163,
+        "height": 658,
+        "caption": "Balanza libre a la espera del vehículo."
+      }
+    ],
+    "video": "https://1drv.ms/v/c/b29f51c5f6f68710/IQCFC7rDaW3WSb4VlRXmaht8ATli5zOQEu2Dp6DfNR-11PI?e=XChaCQ"
+  },
+  "palanquillas": {
+    "gallery": [
+      {
+        "file": "proyectos/palanquillas-1.webp",
+        "alt": "Detección de palanquilla y lectura en mesa",
+        "width": 497,
+        "height": 279,
+        "caption": "Detección en mesa y lectura del número de colada."
+      },
+      {
+        "file": "proyectos/palanquillas-2.webp",
+        "alt": "Aplicativo de agendamientos",
+        "width": 482,
+        "height": 669,
+        "caption": "Agenda para contrastar lo cargado."
+      },
+      {
+        "file": "proyectos/palanquillas-3.webp",
+        "alt": "Cámara PTZ en extremo A",
+        "width": 1082,
+        "height": 660,
+        "caption": "Cámara PTZ en extremo A."
+      },
+      {
+        "file": "proyectos/palanquillas-4.webp",
+        "alt": "Cámara PTZ en el extremo opuesto",
+        "width": 1147,
+        "height": 696,
+        "caption": "Cámara PTZ en el extremo opuesto."
+      },
+      {
+        "file": "proyectos/palanquillas-5.webp",
+        "alt": "Ejemplo de lectura OCR",
+        "width": 184,
+        "height": 194,
+        "caption": "Ejemplo de lectura OCR del código 34115."
+      }
+    ],
+    "video": "https://1drv.ms/v/c/b29f51c5f6f68710/IQBAithjeORtRZxWpJq-UQn_AaU81Gg99qKE00PVEsQIwi0?e=vxboVE"
+  },
+  "epp": {
+    "gallery": [
+      {
+        "file": "proyectos/epp-1.webp",
+        "alt": "Prototipo de detección de EPP en planta",
+        "width": 1440,
+        "height": 810,
+        "caption": "Prototipo de detección de EPP en varias personas."
+      },
+      {
+        "file": "proyectos/epp-2.webp",
+        "alt": "Vista general de la zona",
+        "width": 1440,
+        "height": 810,
+        "caption": "Vista general sin zoom."
+      },
+      {
+        "file": "proyectos/epp-3.webp",
+        "alt": "Zoom sobre la persona detectada",
+        "width": 1440,
+        "height": 810,
+        "caption": "Zoom sobre cada persona detectada."
+      },
+      {
+        "file": "proyectos/epp-4.webp",
+        "alt": "Ejemplo de aviso de uso incorrecto",
+        "width": 412,
+        "height": 697,
+        "caption": "Ejemplo de alerta por falta de tapaoídos."
+      }
+    ],
+    "video": "https://1drv.ms/v/c/b29f51c5f6f68710/IQDBwOliEAw-S7-3_whpV4LYAUq4lhUNcIi6b4n7Doryukc?e=YfxZsQ"
+  },
+  "fragmentadora": {
+    "gallery": [
+      {
+        "file": "proyectos/fragmentadora-1.webp",
+        "alt": "Monitoreo multicámara de la planta fragmentadora",
+        "width": 1440,
+        "height": 762,
+        "caption": "Monitoreo multicámara con zonas de interés (ROI)."
+      },
+      {
+        "file": "proyectos/fragmentadora-2.webp",
+        "alt": "Zona libre",
+        "width": 1440,
+        "height": 810,
+        "caption": "Zona libre con la ROI en verde."
+      },
+      {
+        "file": "proyectos/fragmentadora-3.webp",
+        "alt": "Persona detectada dentro de la zona",
+        "width": 1440,
+        "height": 810,
+        "caption": "Persona detectada: la ROI cambia a rojo y se dispara la alerta."
+      },
+      {
+        "file": "proyectos/fragmentadora-4.webp",
+        "alt": "Ejemplo de alerta con evidencia",
+        "width": 425,
+        "height": 905,
+        "caption": "Alerta por Telegram con clip y hora."
+      }
+    ],
+    "video": "https://1drv.ms/v/c/b29f51c5f6f68710/IQAwFj9lnlo9Q6xnEPdSuIbgAQa_K_FO4YEpqUcAHre_Sjo?e=lh4Xb3"
+  },
+  "comedores": {
+    "gallery": [
+      {
+        "file": "proyectos/comedores-1.webp",
+        "alt": "Vista cenital con línea virtual de conteo",
+        "width": 1440,
+        "height": 810,
+        "caption": "Cámara cenital con línea virtual: cada persona recibe un ID y se cuenta una vez."
+      },
+      {
+        "file": "proyectos/comedores-2.webp",
+        "alt": "Aplicativo web con disponibilidad por comedor",
+        "width": 1022,
+        "height": 430,
+        "caption": "Aplicativo web con espacios disponibles por comedor."
+      }
+    ],
+    "video": "https://1drv.ms/v/c/b29f51c5f6f68710/IQBqlY6tIkf9TKvtu5pGIQBUAYI8xa75nkHV5RKM0Afx33g?e=cjoftR"
+  },
+  "gruas-iman": {
+    "gallery": [
+      {
+        "file": "proyectos/gruas-iman-1.webp",
+        "alt": "Zona roja con una persona detectada",
+        "width": 1440,
+        "height": 810,
+        "caption": "Zona roja: presencia junto a la carga y parada de la grúa."
+      },
+      {
+        "file": "proyectos/gruas-iman-2.webp",
+        "alt": "Aviso en zona amarilla",
+        "width": 1440,
+        "height": 810,
+        "caption": "Zona amarilla: aviso al operador."
+      },
+      {
+        "file": "proyectos/gruas-iman-3.webp",
+        "alt": "Interfaz de monitoreo en cabina",
+        "width": 673,
+        "height": 948,
+        "caption": "Interfaz de monitoreo en cabina."
+      }
+    ],
+    "video": "https://1drv.ms/v/c/b29f51c5f6f68710/IQAIkYYEqUoRQooE3lr9K4kOAabxB2PYIVtyGAmQDS4ls1o?e=miEylk"
+  },
+  "barras-trabadas": {
+    "gallery": [
+      {
+        "file": "proyectos/barras-trabadas-1.webp",
+        "alt": "Demostración con video real de planta",
+        "width": 1280,
+        "height": 662,
+        "caption": "Demostración con video real de planta."
+      },
+      {
+        "file": "proyectos/barras-trabadas-2.webp",
+        "alt": "Simulación de alerta R1",
+        "width": 1280,
+        "height": 662,
+        "caption": "Simulación R1: la barra comienza a desviarse."
+      },
+      {
+        "file": "proyectos/barras-trabadas-3.webp",
+        "alt": "Simulación de parada R2",
+        "width": 1280,
+        "height": 662,
+        "caption": "Simulación R2: el desvío continúa y se ordena la parada."
+      },
+      {
+        "file": "proyectos/barras-trabadas-4.webp",
+        "alt": "Vista a color de las zonas entre cajas",
+        "width": 625,
+        "height": 348,
+        "caption": "Vista a color de las zonas entre cajas."
+      },
+      {
+        "file": "proyectos/barras-trabadas-5.webp",
+        "alt": "Vista infrarroja de la barra",
+        "width": 625,
+        "height": 348,
+        "caption": "Vista infrarroja: la barra destaca sobre un entorno oscuro."
+      },
+      {
+        "file": "proyectos/barras-trabadas-6.webp",
+        "alt": "Arquitectura de control propuesta",
+        "width": 1268,
+        "height": 712,
+        "caption": "Arquitectura con red de cámaras aislada, señales al PLC y evidencias hacia la red corporativa."
+      }
+    ],
+    "video": "https://1drv.ms/v/c/b29f51c5f6f68710/IQBQHBcPE6cjRrl6Ql02V0CJAXIzgPH6MiaMTXYDqdilBK4?e=JQJF1M"
+  },
+  "cruceta": {
+    "gallery": [
+      {
+        "file": "proyectos/cruceta-1.webp",
+        "alt": "Vista cenital con área libre",
+        "width": 1440,
+        "height": 810,
+        "caption": "Área libre: indicador verde."
+      },
+      {
+        "file": "proyectos/cruceta-2.webp",
+        "alt": "Advertencia en zona amarilla",
+        "width": 1440,
+        "height": 810,
+        "caption": "Zona amarilla: advertencia."
+      },
+      {
+        "file": "proyectos/cruceta-3.webp",
+        "alt": "Detección y parada en zona roja",
+        "width": 1440,
+        "height": 810,
+        "caption": "Zona roja: ingreso al área protegida, indicador rojo y parada."
+      }
+    ],
+    "video": "https://drive.google.com/file/d/1f7-dgm86ufI2hUzRNH9oYLPdSndueUbq/view?usp=drive_link"
+  }
+}
